@@ -1,5 +1,19 @@
 # Arkitektur och källor
 
+* https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/
+
+<img width="943" height="980" alt="image" src="https://github.com/user-attachments/assets/9022264a-ec8c-41c5-9095-b287fe05e8e2" />
+
+Det arkitektoniskt intressanta
+- Ingen vendor lock-in för själva applikationen – ingen backend eller SQL-databas behövs.
+- Things not Strings – gravstenar, personer, fotografier och källor representeras som kunskapsobjekt.
+- Proveniens – originaldata och samtliga 75 ursprungliga commits bevaras.
+- Öppna format – informationen kan återanvändas oberoende av webbgränssnittet.
+- Källkritik – hypoteser och kandidatmatchningar skiljs från etablerade fakta.
+Jag har lagt till GitHub Pages och en valfri webbserver som tänkbara alternativa driftmiljöer, inte som verifierade installationer. Historiska URL:er på chatgpt.site är fortfarande beroende av den ursprungliga värden, och användarnas localStorage följer inte automatiskt med vid en flytt.
+
+ChatGPT Sites är en möjlig publiceringsplattform – inte kunskapens ägare.
+
 ## Teknisk arkitektur
 
 Sites version 75 publicerades den 23 november 2026. Källan är den kompletta Git-grenen från webbplatsens Sites-repo. `.openai/hosting.json` anger `dist` som statisk rot. Den publicerade startsidan jämfördes med källan. Den blev byte-identisk efter borttagning av ett skript som Cloudflares leveranslager injicerade. Originalet och alla 75 commits finns i Git. Versionsregistret i `provenance/` anger motsvarande commits och rapporterade leveransarkivhashar. Leveransarkiven ingår genom sitt motsvarande Git-innehåll, med tjänstens metadata som referens.
