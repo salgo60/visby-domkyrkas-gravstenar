@@ -1,0 +1,799 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    },
+    "ocrCandidate": {
+      "@id": "ex:ocrCandidate",
+      "@type": "@id"
+    },
+    "ocrTextCandidate": {
+      "@id": "ex:ocrTextCandidate",
+      "@type": "@id"
+    },
+    "archiveProposal": {
+      "@id": "ex:archiveProposal",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object",
+      "@type": "schema:VisualArtwork",
+      "identifier": [
+        "Hamner 47",
+        "visby:grave:hamner-47"
+      ],
+      "name": {
+        "sv": "Gravsten 47: Hans Grade, Elsebe Graden, Michael Jönsson och Margareta Schlau"
+      },
+      "about": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "source": "https://www.wikidata.org/entity/Q131850998",
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=47#database"
+      ],
+      "description": {
+        "sv": "Hamner återger två plattyska gravskrifter för Hans Grade (1438) och Elsebe Graden (1449) samt en senare latinsk inskrift med Michael Jönsson och Margareta Schlau. Hamner anser att de två förstnämnda förmodligen var man och hustru."
+      },
+      "mentionedName": {
+        "sv": [
+          "Hans Grade",
+          "Elsebe Graden",
+          "Michael Jönsson",
+          "Margareta Schlau"
+        ]
+      },
+      "sameAs": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#grave-47"
+      ],
+      "candidateMatch": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#match-raa-16000200029665",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#match-raa-16000200029666",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#match-raa-16000200029668"
+      ],
+      "sourceProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#bok-sidhansvisning",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#bok-plansch-20"
+      ],
+      "ocrCandidate": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#ocr-1933",
+      "reviewedBookText": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-2",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-4",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-5",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-6"
+      ],
+      "ocrTextCandidate": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-1",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-3"
+      ],
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/manifest.json",
+          "@type": "schema:MediaObject",
+          "schema:name": "IIIF-prototyp: grav 47, plansch 20",
+          "schema:encodingFormat": "application/ld+json",
+          "schema:description": "Preliminära markeringar på fotografiet; inga exakta läsningar av det omtvistade årtalet har fastställts."
+        }
+      ],
+      "archiveProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-vigsel-251290.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-dod-406485.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-dod-407798.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-dod-407225.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-gravbok-1680-1754.html#object"
+      ],
+      "mentions": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-michael-jonsson.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-hans-grade.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-elsebe-graden.html#object"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "@type": "schema:Church",
+      "name": {
+        "de": "Dom zu Visby",
+        "en": "Visby Cathedral",
+        "sv": "Visby domkyrka",
+        "nb": "Visby domkirke",
+        "nl": "Visby Cathedral",
+        "da": "Visby Domkirke"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q664018"
+      ],
+      "seeAlso": [
+        "https://libris.kb.se/dbqsrx8x07jsb03",
+        "https://www.google.com/maps?cid=168061327904361171",
+        "https://kulturnav.org/d3aaddae-66c9-4675-a88f-26d715b9e4a7",
+        "https://samlingar.shm.se/geo/D624A488-FD04-442E-9EED-A716C8EA0304",
+        "https://www.openstreetmap.org/way/127396508"
+      ],
+      "description": {
+        "sv": "Visby domkyrka. Externa katalog- och kartsidor anges som relaterade länkar; de kan beskriva kyrkan utan att vara identiska med den fysiska byggnaden.",
+        "en": "Visby Cathedral. External catalogue and map pages are related resources; they may describe the church rather than be identical to the physical building."
+      }
+    },
+    {
+      "@id": "https://www.wikidata.org/entity/Q131850998",
+      "@type": "schema:Book",
+      "name": {
+        "sv": "Visby domkyrkas gravstenar"
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/1"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029665",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029665",
+      "description": {
+        "sv": "Gravsten. Hr 47."
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/767be47f-00e5-4fcc-9070-689478324c80"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "http://rightsstatements.org/vocab/CNE/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/767be47f-00e5-4fcc-9070-689478324c80",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029665_",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten. Hr 47."
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#match-raa-16000200029665",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029665",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/767be47f-00e5-4fcc-9070-689478324c80"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029666",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029666",
+      "description": {
+        "sv": "Gravsten. Hr 47."
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/fd359ada-0c4e-43cf-bd57-fed27798bde5"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/fd359ada-0c4e-43cf-bd57-fed27798bde5",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029666_540-540.TIF",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten. Hr 47."
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#match-raa-16000200029666",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029666",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/fd359ada-0c4e-43cf-bd57-fed27798bde5"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029668",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029668",
+      "description": {
+        "sv": "Gravsten. Hr 47."
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/410318b6-a4bf-4d79-ab5b-2aad49d78889"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "http://rightsstatements.org/vocab/CNE/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/410318b6-a4bf-4d79-ab5b-2aad49d78889",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029668_",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten. Hr 47."
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#match-raa-16000200029668",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029668",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/410318b6-a4bf-4d79-ab5b-2aad49d78889"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#bok-sidhansvisning",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-077.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "OCR-avläst gravnummer i Hamners inventarium. Sidan kan fortsätta; kontrollera mot boken."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.json#bok-plansch-20",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-20.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Förslag baserat på Wikimedia Commons bildbeskrivning och projektets planschregister. Kontrollera att numret syns i planschen."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://commons.wikimedia.org/wiki/File:Plansch-20-pdfsida-297.jpg"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-077.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – Commons PDF sida 77"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 77,
+      "seeAlso": [
+        "https://commons.wikimedia.org/w/index.php?title=File:Visby_domkyrkas_gravstenar.pdf&page=77",
+        "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+      ],
+      "description": {
+        "sv": "Tryckt sida 70. Commons PDF sida 77. Länken till KB är föreslagen utifrån ett sidnummerförskjutning och behöver kontrolleras."
+      },
+      "schema:pagination": "70"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-20.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – plansch 20"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 20,
+      "seeAlso": [
+        "https://commons.wikimedia.org/wiki/File:Plansch-20-pdfsida-297.jpg"
+      ],
+      "description": {
+        "sv": "Plansch i Hamners bok; Commons-bildens motivkoppling behöver kontrolleras."
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#ocr-1933",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Hamner 47: maskinläst bokavsnitt, ogranskat",
+      "schema:text": "47- Pl. 20.\n\n  Korgolvets S del. Stor medeltida gravsten med tvenne plattyska grav-\nskrifter (Ti o. Tu) från 1400-talets mitt; ovanligt vackra och välformade\nminuskler.  Latinsk 1700-tals gravskrift (Tin) utan årtal på mittfältets\növerdel; stor medeltida skd. med hantverkareemblem (tång) samt ett litet\nbom. (Fig.). Evgs. inom hörnringar. En av domkyrkans bäst bevarade\nmedeltidsstenar.\n  Ljusgrå visbykalksten. 348 X 230.\n Litt. o. avb.: Ekd a s. 43; PAS 1854 n:r 17; Lm 379 o. 386; Foto ATA o.\nUUB.\n\n  Text I: © na . ber bort ® vpi cheb^iu beS äteren ® Subag^e’.\nna pa ® bcbc. bo ötarf grabc. bibbet got. vor em. .\n\n  Text II: + 3n . ® beme . iare Cö ♦ cccc .\n Jliv in beme bage.\nfunte mar . ® cuö ftarf ^Ifcbe gråben © . bibbet .\n got ♦ vor . Se.\n\n Ehuru dessa texter äro fullkomligt oskadade på stenen förekommer ett\nmycket stort antal felläsningar i de äldre uppteckningarna. De förnämsta\nfelaktigheterna äro hos Lm 386, där bland annat årtalet mcccclix (1459)\nanförts i stället för mccccxlix (1449), samt hos Ekd där o bii t före-\nkommer i Text II i stället för s t a r f. Lm har förbisett att citera E vid\nbåda texterna.\n Text I: År 1438 efter Kristi födelse på andra söndagen efter f>åsk då\ndog Hans Grade. Bedjen Gud för honom!\n  Påskdagen inföll detta år den 13 april och G:s dödsdag alltså den 27\napril.\n Text II: År 144g på S:t Marcus dag dog Elsebe Graden. Bedjen Gud\nför henne!\n 71\n\n  Marcusdagen firades den 25 april.\n  De båda gravtexterna avse förmodligen man och hustru.\n\n Text III: MICHAEL IÖNSSON\n ET\n MARGARETA SCHLAU\n CUM HAEREDIBUS SUIS\n BEATI MORTUI QUI IN DOMINO MO-\n RIUNTUR A MODO : ETAM DICIT\n SPIRITUS UT REQUIESCANT A LA-\n\n BORIBUS SUIS : OPERA ENIM EORUM\n\n SEQUUNTUR ILLOS. APOC : 14. V: 13\n\n  Michael Jönsson och Margareta Schlau jämte deras arvingar.\n  Saliga äro de döda, som i Herranom dö härefter; även säger anden, att de\nskola vila sig från sitt arbete, ty deras gärningar skola följa dem efter.\n Johannes Uppenbarelsebok. 14:13.\n  Anm. Köpmannen och rådmannen i Visby Michel Jensen; född 1666,\ndöd  17/10 1727. Hustrun Margareta Schlau, dotter till köpmannen i\nVisby Clas Berndtsson Schlau, född 17/3 1670, död 14/4 1760. Gift med M.\nJensen 23/11 1699. Barnen antogo efter faderns död moderns namn.",
+      "schema:description": "Automatisk OCR och föreslagen avsnittsgräns; kontrollera mot originalet. Kan innehålla beskrivning, inskrift, översättning och kommentarer.",
+      "schema:pageStart": 70,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+      },
+      "ex:reviewStatus": "unreviewed",
+      "ex:sectionBoundaryMethod": "number"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-1",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Text I – plattyska, ogranskad OCR",
+      "schema:text": {
+        "@value": "© na . ber bort ® vpi cheb^iu beS äteren ® Subag^e’.\nna pa ® bcbc. bo ötarf grabc. bibbet got. vor em. .",
+        "@language": "gml"
+      },
+      "schema:description": "Maskinläsning av bokens plattyska text, inte granskad: flera bokstäver och förkortningar är felaktiga. Använd boksidan för att kontrollera texten.",
+      "schema:pageStart": 70,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+      },
+      "ex:textType": "unreviewed_ocr",
+      "ex:reviewStatus": "unreviewed"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-2",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Hamners svenska översättning av text I",
+      "schema:text": {
+        "@value": "År 1438 efter Kristi födelse på andra söndagen efter påsk då dog Hans Grade. Bedjen Gud för honom!",
+        "@language": "sv"
+      },
+      "schema:description": "Avskrivet från Hamners tryckta bok. Skiljetecken och radindelning kan vara förenklade; jämför med boksidan och stenen.",
+      "schema:pageStart": 70,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+      },
+      "ex:textType": "translation",
+      "ex:reviewStatus": "checkedAgainstPrintedPage"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-3",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Text II – plattyska, ogranskad OCR",
+      "schema:text": {
+        "@value": "+ 3n . ® beme . iare Cö ♦ cccc .\nJliv in beme bage.\nfunte mar . ® cuö ftarf ^Ifcbe gråben © . bibbet .\ngot ♦ vor . Se.",
+        "@language": "gml"
+      },
+      "schema:description": "Maskinläsning av bokens plattyska text, inte granskad: flera bokstäver och förkortningar är felaktiga. Använd boksidan för att kontrollera texten.",
+      "schema:pageStart": 70,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+      },
+      "ex:textType": "unreviewed_ocr",
+      "ex:reviewStatus": "unreviewed"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-4",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Hamners svenska översättning av text II",
+      "schema:text": {
+        "@value": "År 1449 på S:t Marcus dag dog Elsebe Graden. Bedjen Gud för henne!",
+        "@language": "sv"
+      },
+      "schema:description": "Avskrivet från Hamners tryckta bok. Skiljetecken och radindelning kan vara förenklade; jämför med boksidan och stenen.",
+      "schema:pageStart": 70,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+      },
+      "ex:textType": "translation",
+      "ex:reviewStatus": "checkedAgainstPrintedPage"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-5",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Text III – latinsk inskrift enligt Hamner",
+      "schema:text": {
+        "@value": "MICHAEL IÖNSSON\nET\nMARGARETA SCHLAU\nCUM HAEREDIBUS SUIS\nBEATI MORTUI QUI IN DOMINO MO-\nRIUNTUR A MODO : ETAM DICIT\nSPIRITUS UT REQUIESCANT A LA-\nBORIBUS SUIS : OPERA ENIM EORUM\nSEQUUNTUR ILLOS. APOC : 14. V : 13",
+        "@language": "la"
+      },
+      "schema:description": "Avskrivet från Hamners tryckta bok. Skiljetecken och radindelning kan vara förenklade; jämför med boksidan och stenen.",
+      "schema:pageStart": 71,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+      },
+      "ex:textType": "transcription",
+      "ex:reviewStatus": "checkedAgainstPrintedPage"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#boktext-6",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Hamners svenska översättning av text III",
+      "schema:text": {
+        "@value": "Michael Jönsson och Margareta Schlau jämte deras arvingar.\nSaliga äro de döda, som i Herranom dö härefter; även säger anden, att de skola vila sig från sitt arbete, ty deras gärningar skola följa dem efter.\nJohannes Uppenbarelsebok. 14:13.",
+        "@language": "sv"
+      },
+      "schema:description": "Avskrivet från Hamners tryckta bok. Skiljetecken och radindelning kan vara förenklade; jämför med boksidan och stenen.",
+      "schema:pageStart": 71,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+      },
+      "ex:textType": "translation",
+      "ex:reviewStatus": "checkedAgainstPrintedPage"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-vigsel-251290.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-47-vigsel-251290",
+      "schema:name": "Vigsel: Michell Jönssohn och Margreta Schlau",
+      "schema:description": "Namnen, Michells yrke handelsman, platsen och vigseldagen stämmer med Hamners uppgifter på s. 71. Namnvarianter förekommer.",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-michael-jonsson.html#object"
+        }
+      ],
+      "ex:relationToGrave": "Personer på gravstenen",
+      "ex:matchAssessment": "stark kandidat",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Namnen, Michells yrke handelsman, platsen och vigseldagen stämmer med Hamners uppgifter på s. 71. Namnvarianter förekommer.",
+      "ex:limitations": "Originalposten och eventuell gemensam förlaga är ännu inte kontrollerade. Volym och bild-ID saknas i verktygssvaret.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:registerRecordIdentifier": "Vigsel 251290",
+      "ex:registerEvidence": "Riksarkivets MCP-resultat, sökt 2026-10-31; direktlänk till registerpost och originalbild saknas i svaret.",
+      "ex:searchQuery": "Schlau; Visby; 1680–1720; vigsel",
+      "schema:temporalCoverage": "1699-11-23",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-dod-406485.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-47-dod-406485",
+      "schema:name": "Dödsnotis: Margaretha Schlau",
+      "schema:description": "Namn, plats och dödsdag stämmer med Hamners uppgift om Margareta Schlau på s. 71.",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object"
+        }
+      ],
+      "ex:relationToGrave": "Person på gravstenen",
+      "ex:matchAssessment": "stark kandidat",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Namn, plats och dödsdag stämmer med Hamners uppgift om Margareta Schlau på s. 71.",
+      "ex:limitations": "Kontrollera originalhandlingen. Verktygssvaret angav arkivets referenskod, men ingen volym eller bildlänk.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:registerRecordIdentifier": "Döda 406485",
+      "ex:registerEvidence": "Riksarkivets MCP-resultat, sökt 2026-10-31; direktlänk till registerpost och originalbild saknas i svaret.",
+      "ex:searchQuery": "Schlau; Visby; 1690–1780; döda",
+      "schema:temporalCoverage": "1760-04-14",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-dod-407798.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-47-dod-407798",
+      "schema:name": "Dödsnotis: Clas Michaelsson Schlau",
+      "schema:description": "Efternamnet, patronymikonet och Visby motiverar en undersökning. Hamner uppger att parets barn antog moderns släktnamn.",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-michael-jonsson.html#object"
+        }
+      ],
+      "ex:relationToGrave": "Möjlig släkting; ej fastställt",
+      "ex:matchAssessment": "möjligt släktspår",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Efternamnet, patronymikonet och Visby motiverar en undersökning. Hamner uppger att parets barn antog moderns släktnamn.",
+      "ex:limitations": "Kombinationen är inte bevis för att Clas är parets barn eller släkt med personerna på stenen. Kontrollera födelse-, vigsel- och dödnotiser. Dödnotisens original och volym saknas.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:registerRecordIdentifier": "Döda 407798",
+      "ex:registerEvidence": "Riksarkivets MCP-resultat, sökt 2026-10-31; direktlänk till registerpost och originalbild saknas i svaret.",
+      "ex:searchQuery": "Schlau; Visby; 1690–1780; döda",
+      "schema:temporalCoverage": "1772-03-02",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+        }
+      ],
+      "ex:relatedDocument": {
+        "@id": "https://sok.riksarkivet.se/bildvisning/A0068502_00168"
+      },
+      "ex:relatedDocumentNote": "Maskinläst text nämner Claes Michael Schlau och hans bror Joen Schlau. Jämför originalet; kopplingen till registerposterna och paret på grav 47 är inte verifierad."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-dod-407225.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-47-dod-407225",
+      "schema:name": "Dödsnotis: Jöns Schlau",
+      "schema:description": "Samma släktnamn och plats ger ett forskningsspår, men visar inte i sig ett släktskap.",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-michael-jonsson.html#object"
+        }
+      ],
+      "ex:relationToGrave": "Möjlig släkting; ej fastställt",
+      "ex:matchAssessment": "möjligt släktspår",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Samma släktnamn och plats ger ett forskningsspår, men visar inte i sig ett släktskap.",
+      "ex:limitations": "Släktskap och identitet är inte verifierade. Undersök familjerelationer i originalhandlingar; dödnotisens volym och bildlänk saknas.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:registerRecordIdentifier": "Döda 407225",
+      "ex:registerEvidence": "Riksarkivets MCP-resultat, sökt 2026-10-31; direktlänk till registerpost och originalbild saknas i svaret.",
+      "ex:searchQuery": "Schlau; Visby; 1690–1780; döda",
+      "schema:temporalCoverage": "1766-06-20",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+        }
+      ],
+      "ex:relatedDocument": {
+        "@id": "https://sok.riksarkivet.se/bildvisning/A0068502_00168"
+      },
+      "ex:relatedDocumentNote": "Maskinläst text nämner Claes Michael Schlau och hans bror Joen Schlau. Jämför originalet; kopplingen till registerposterna och paret på grav 47 är inte verifierad."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-47-margareta-schlau",
+      "name": {
+        "sv": "Margareta Schlau"
+      },
+      "description": {
+        "sv": "Lokal personpost baserad på det namn som Hamner återger vid grav 47. Personkopplingar till arkivträffar är förslag och måste granskas."
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/77",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=47#database"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-michael-jonsson.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-47-michael-jonsson",
+      "name": {
+        "sv": "Michael Jönsson"
+      },
+      "description": {
+        "sv": "Lokal personpost baserad på det namn som Hamner återger vid grav 47. Personkopplingar till arkivträffar är förslag och måste granskas."
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/77",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=47#database"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-gravbok-1680-1754.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-47-gravbok-1680-1754",
+      "schema:name": "Gravbok 1680–1754 – forskningsspår för grav 47",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+      },
+      "ex:researchFocus": [],
+      "ex:researchFocusName": "Hans Grade; Elsebe Graden; Michael Jönsson; Margareta Schlau",
+      "ex:relationToGrave": "Källförslag för grav 47",
+      "ex:matchAssessment": "källa att undersöka",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Arkivförteckningen anger en gravbok för Visby domkyrkoförsamling 1680–1754. Den kan undersökas för uppgifter om gravar, innehavare och placering.",
+      "ex:limitations": "Ingen gravspecifik träff har identifierats. Det är inte känt om denna sten eller person förekommer i volymen; kontrollera innehåll och originalhandling.",
+      "ex:archiveReference": "SE/ViLA/23085/O I b a/1",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+      },
+      "ex:archiveUrlScope": "Katalogpost för volym, inte en gravspecifik träff",
+      "ex:registerRecordIdentifier": "",
+      "ex:searchQuery": "Katalogförteckning, Visby domkyrkoförsamlings gravböcker",
+      "ex:sourceType": "Gravbok – forskningsspår",
+      "ex:sourceRetrieved": "2026-10-31",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+        },
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-hans-grade.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-47-hans-grade",
+      "name": {
+        "sv": "Hans Grade"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för en person som anges i projektets uppgifter om Hamner 47. Namnformen, identiteten och kopplingen till gravstenen behöver kontrolleras mot Hamners bok och originalkällor.",
+        "en": "Local research record for a person named in the project record for Hamner 47. The name, identity and connection require verification against Hamner and original sources."
+      },
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+        }
+      ],
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=47#database",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-elsebe-graden.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-47-elsebe-graden",
+      "name": {
+        "sv": "Elsebe Graden"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för en person som anges i projektets uppgifter om Hamner 47. Namnformen, identiteten och kopplingen till gravstenen behöver kontrolleras mot Hamners bok och originalkällor.",
+        "en": "Local research record for a person named in the project record for Hamner 47. The name, identity and connection require verification against Hamner and original sources."
+      },
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+        }
+      ],
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=47#database",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html"
+      ]
+    }
+  ]
+}

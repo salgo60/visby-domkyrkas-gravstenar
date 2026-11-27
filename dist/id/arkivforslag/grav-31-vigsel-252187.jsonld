@@ -1,0 +1,155 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    },
+    "hasTranscription": {
+      "@id": "ex:hasTranscription",
+      "@type": "@id"
+    },
+    "hasTranslation": {
+      "@id": "ex:hasTranslation",
+      "@type": "@id"
+    },
+    "ocrCandidate": {
+      "@id": "ex:ocrCandidate",
+      "@type": "@id"
+    },
+    "reviewedBookText": {
+      "@id": "ex:reviewedBookText",
+      "@type": "@id"
+    },
+    "ocrTextCandidate": {
+      "@id": "ex:ocrTextCandidate",
+      "@type": "@id"
+    },
+    "archiveProposal": {
+      "@id": "ex:archiveProposal",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-31-vigsel-252187.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-31-vigsel-252187",
+      "schema:name": "Vigsel: Hans Helling och Margareta Andersdotter Lindh",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-31.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-31-jacob-helling.html#object"
+        }
+      ],
+      "ex:researchFocusName": "Jacob Helling",
+      "ex:relationToGrave": "Källförslag för grav 31",
+      "ex:matchAssessment": "möjligt släktspår",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Vigselregistret anger Hans Helling och Margareta Andersdotter Lindh i Visby 1712. Hamner återger namnet Jacob H Helling och årtalen 1710 och 1737 på grav 31.",
+      "ex:limitations": "Samma ovanligare efternamn, plats och tidsperiod motiverar vidare undersökning. Ett släktskap eller en identitet är inte fastställt. Registersvaret anger arkivbildare men saknar volym och bild-ID; länken gäller kyrkoarkivet, inte den enskilda posten.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:archiveUrlScope": "Kyrkoarkiv på arkivnivå, inte direkt till registerposten",
+      "ex:registerRecordIdentifier": "Vigsel 252187",
+      "ex:registerEvidence": "Indexuppgift från Riksarkivet MCP; enskild registerpost saknar direktlänk i svaret.",
+      "ex:searchQuery": "Visby stadsförsamling; namnvariant; vigselregister",
+      "ex:sourceType": "Vigselregister",
+      "ex:sourceRetrieved": "2026-10-31",
+      "schema:temporalCoverage": "1712-07-01",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/63"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-31-jacob-helling.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-31-jacob-helling",
+      "name": {
+        "sv": "Jacob Helling"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för namnet i anslutning till Hamners gravpost. Identifiering och släktskap ska kontrolleras."
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/63",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=31#database"
+      ]
+    }
+  ]
+}

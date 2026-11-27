@@ -1,0 +1,337 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    },
+    "ocrCandidate": {
+      "@id": "ex:ocrCandidate",
+      "@type": "@id"
+    },
+    "archiveProposal": {
+      "@id": "ex:archiveProposal",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#object",
+      "@type": "schema:VisualArtwork",
+      "identifier": [
+        "Hamner 11",
+        "visby:grave:hamner-11"
+      ],
+      "name": {
+        "sv": "Gravsten 11: Gravsten nr 11 (Katarina Rosenkrantz)"
+      },
+      "about": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "source": "https://www.wikidata.org/entity/Q131850998",
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=11#database"
+      ],
+      "description": {
+        "sv": "Projektets sammanställning: kontrollera identifiering, uppgifter och plats mot Hamners bok och originalkällor. Om gravstenen har flyttats innebär kopplingen till domkyrkan inte att den finns där idag."
+      },
+      "mentionedName": {
+        "sv": [
+          "Katarina Rosenkrantz & Mette Hardenberg"
+        ]
+      },
+      "sameAs": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#grave-11"
+      ],
+      "candidateMatch": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.json#match-raa-16000200029603"
+      ],
+      "sourceProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.json#bok-plansch-28"
+      ],
+      "ocrCandidate": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#ocr-1933",
+      "archiveProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-11-gravbok-1680-1754.html#object"
+      ],
+      "mentions": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-11-katarina-rosenkrantz.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-11-mette-hardenberg.html#object"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "@type": "schema:Church",
+      "name": {
+        "de": "Dom zu Visby",
+        "en": "Visby Cathedral",
+        "sv": "Visby domkyrka",
+        "nb": "Visby domkirke",
+        "nl": "Visby Cathedral",
+        "da": "Visby Domkirke"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q664018"
+      ],
+      "seeAlso": [
+        "https://libris.kb.se/dbqsrx8x07jsb03",
+        "https://www.google.com/maps?cid=168061327904361171",
+        "https://kulturnav.org/d3aaddae-66c9-4675-a88f-26d715b9e4a7",
+        "https://samlingar.shm.se/geo/D624A488-FD04-442E-9EED-A716C8EA0304",
+        "https://www.openstreetmap.org/way/127396508"
+      ],
+      "description": {
+        "sv": "Visby domkyrka. Externa katalog- och kartsidor anges som relaterade länkar; de kan beskriva kyrkan utan att vara identiska med den fysiska byggnaden.",
+        "en": "Visby Cathedral. External catalogue and map pages are related resources; they may describe the church rather than be identical to the physical building."
+      }
+    },
+    {
+      "@id": "https://www.wikidata.org/entity/Q131850998",
+      "@type": "schema:Book",
+      "name": {
+        "sv": "Visby domkyrkas gravstenar"
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/1"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029603",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029603",
+      "description": {
+        "sv": "Gravsten, Hr 11."
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/d818d923-48f4-42bf-b5af-9aa1a64add55"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/d818d923-48f4-42bf-b5af-9aa1a64add55",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029603_540-501.TIF",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten, Hr 11."
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.json#match-raa-16000200029603",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029603",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/d818d923-48f4-42bf-b5af-9aa1a64add55"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.json#bok-plansch-28",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-28.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Förslag baserat på Wikimedia Commons bildbeskrivning och projektets planschregister. Kontrollera att numret syns i planschen."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://commons.wikimedia.org/wiki/File:Plansch-28-pdfsida-305.jpg"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-28.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – plansch 28"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 28,
+      "seeAlso": [
+        "https://commons.wikimedia.org/wiki/File:Plansch-28-pdfsida-305.jpg"
+      ],
+      "description": {
+        "sv": "Plansch i Hamners bok; Commons-bildens motivkoppling behöver kontrolleras."
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#ocr-1933",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Hamner 11: maskinläst bokavsnitt, ogranskat",
+      "schema:text": "II. Pl. 28.\n\n  Katharina Rosenkrantz’ gravsten. Högkoret; nederdelen\ndold under altartrappan. Hela ytan upptages av en sen 1500-tals latinsk\ntext med upphöjda bokstäver i tättställda rader (T). De sex första raderna\n\nutgöra ett bibelcitat, i:a Korintierbrevet 15: 54—55. Därefter följer\ngravskriften på tre rader; sista raden oåtkomlig under trappsteget. Ste-\nnen i dåligt skick;\n ytan starkt sönderfallen, varvid enskilda bokstäver och\nhela textdelar gått förlorade. Med hjälp av äldre,\n visserligen delvis mycket\nfelaktiga uppteckningar har det varit möjligt att till största delen rekon-\nstruera texten. Av denna framgår, att stenen täckt en\n grav, vari jordats\n 37\n\ntvenne kvinnor, fru Katarina Rosenkrantz-Hardenberg och hennes dotter\nMette.Sedan mannen, ståthållaren Eiler Hardenberg, ett par år efter\nmakans död lämnat Gotland, anskaffades förmodligen ett dyrbarare\ngravmonument (n:r 4).\n  Visbykalksten. [82] X 143.\n  Litt. o. avb.: SpW s. 242; AGW 911 (avskrift efter Spegel); PAS b. sid.\n48 (åtföljes ej av Pl.); PAS i UUB, blyertsteckning; Foto ATA o. UUB.\n\nText:\n  CV •\n\n AVTE •\n\n CORRVPTIBILE •\n HOC •\n\n IDVERIT •\n IC\n\n  [ORRVP]TIBILI[TA]TE\n •\n ET •\n MORTALE •\n HOC •\n IDV\n\n  ER[IT IM]MORTALITATÉ TUC FIET SERMO QVI\n • • • • •\n\n  SC[RIPTUS] EST ABSORPTA- [EST] MORS I V[IC]\n • • • • •\n\n  [TORIAM] VBI  TWS MORS  •\n ACVLEVS • • • • •\n\n VBI\n  TVA •\n IFERNE •\n VICTORIA •\n I •\n COR •\n XV-\n  NOBIL •\n ET •\n FORT [KATH]AR[INA]  ROSENKRANTZ •\n\n  VIRGO METTA SIMVL  • • •\n\n IA[CE]T HOC TVMVLOQVE QVIESCVT\n • • •\n\n  [HASQ\n •\n DVAS CVNCTI SPERAMVS CERNERE COELO ]\n • • • • •\n\n  Det, som är satt inom klämmer, är supplerat efter äldre läsningar.\n  Cum autem corruptibile hoc induerit incorruptibilitatem et mortale hoc\ninduerit immortalitaiem, tunc fiet sermo qvi scriptus est: absorpta est mors\nin victoriam; ubi tuus, mors, aculeus; ubi tua, inferne, victoria? 1 Cor: XV.\n\n Nobilis etfort[is iacet hic} Katharina Rosenkrantz,\n virgo qviescunt,\n Metta simul 'iacet, hoc tumuloque\n\n hasque duas cuncti sper amus eernerecoelo.\n  Här nedan återgives som översättning av det latinska- bibelspråket\nden samtida svenska bibeltexten: . .\n ■\n\n Men tå thetta förgängeliga ikläder sig pförgängelighetenq, och thetta dödhe-\n\nliga ikläder sig odödhelighetena, så varder thet ordet fulkompnadt, som skriff-\nwit är: Dödhen är upswolghen uthi seghren. Tu dödh, hwar är tin udd? Tu\n ’\n\nhelwete, hwar är tin segher? De följande’ versraderna betyda:\n Den ädla och [modiga} Katarina Rosenkrantz ligger [här}; jungfru Metta\nKgger jämte henne, och de vila i denna grav. Och vi hoppas alla att få skåda\ndessa båda i himmelen.",
+      "schema:description": "Automatisk OCR och föreslagen avsnittsgräns; kontrollera mot originalet. Kan innehålla beskrivning, inskrift, översättning och kommentarer.",
+      "schema:pageStart": 36,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/42"
+      },
+      "ex:reviewStatus": "unreviewed",
+      "ex:sectionBoundaryMethod": "number"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-11-gravbok-1680-1754.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-11-gravbok-1680-1754",
+      "schema:name": "Gravbok 1680–1754 – forskningsspår för grav 11",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#object"
+      },
+      "ex:researchFocus": [],
+      "ex:researchFocusName": "Katarina Rosenkrantz & Mette Hardenberg",
+      "ex:relationToGrave": "Källförslag för grav 11",
+      "ex:matchAssessment": "källa att undersöka",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Arkivförteckningen anger en gravbok för Visby domkyrkoförsamling 1680–1754. Den kan undersökas för uppgifter om gravar, innehavare och placering.",
+      "ex:limitations": "Ingen gravspecifik träff har identifierats. Det är inte känt om denna sten eller person förekommer i volymen; kontrollera innehåll och originalhandling.",
+      "ex:archiveReference": "SE/ViLA/23085/O I b a/1",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+      },
+      "ex:archiveUrlScope": "Katalogpost för volym, inte en gravspecifik träff",
+      "ex:registerRecordIdentifier": "",
+      "ex:searchQuery": "Katalogförteckning, Visby domkyrkoförsamlings gravböcker",
+      "ex:sourceType": "Gravbok – forskningsspår",
+      "ex:sourceRetrieved": "2026-10-31",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+        },
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/42"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-11-katarina-rosenkrantz.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-11-katarina-rosenkrantz",
+      "name": {
+        "sv": "Katarina Rosenkrantz"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för en person som anges i projektets uppgifter om Hamner 11. Namnformen, identiteten och kopplingen till gravstenen behöver kontrolleras mot Hamners bok och originalkällor.",
+        "en": "Local research record for a person named in the project record for Hamner 11. The name, identity and connection require verification against Hamner and original sources."
+      },
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#object"
+        }
+      ],
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=11#database",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-11-mette-hardenberg.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-11-mette-hardenberg",
+      "name": {
+        "sv": "Mette Hardenberg"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för en person som anges i projektets uppgifter om Hamner 11. Namnformen, identiteten och kopplingen till gravstenen behöver kontrolleras mot Hamners bok och originalkällor.",
+        "en": "Local research record for a person named in the project record for Hamner 11. The name, identity and connection require verification against Hamner and original sources."
+      },
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html#object"
+        }
+      ],
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=11#database",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-11.html"
+      ]
+    }
+  ]
+}

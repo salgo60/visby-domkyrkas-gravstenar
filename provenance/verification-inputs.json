@@ -1,0 +1,19 @@
+{
+  "source_index_sha256": "8f9d59fe1bf142c02eaafd18ff54670426eab1997711965100fa431d860d030c",
+  "production_response_index_sha256": "1c8f8acd1f80f7ec58c1fcbf04b1160efdea83df85efd293d3072324c3e512c2",
+  "production_index_after_removing_cloudflare_delivery_script_sha256": "8f9d59fe1bf142c02eaafd18ff54670426eab1997711965100fa431d860d030c",
+  "vendor": {
+    "vendor/tailwind-3.4.17.js": {
+      "url": "https://cdn.tailwindcss.com/3.4.17",
+      "sha256": "176e894661aa9cdc9a5cba6c720044cbbf7b8bd80d1c9a142a7c24b1b6c50d15"
+    },
+    "vendor/tailwind-LICENSE": {
+      "url": "https://raw.githubusercontent.com/tailwindlabs/tailwindcss/v3.4.17/LICENSE",
+      "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    },
+    "vendor/plansch-20.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Plansch-20-pdfsida-297.jpg",
+      "sha256": "fa0cabcb5c58b5d7c44a9b51b2d79a67454378aceac34ec53bfca6b1f4f88315"
+    }
+  }
+}

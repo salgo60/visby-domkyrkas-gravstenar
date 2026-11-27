@@ -1,0 +1,12 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix ex: <https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#> .
+
+# Exempelkontroll: varje projektpåstående ska ange minst en källresurs.
+ex:ClaimSourceShape a sh:NodeShape ;
+    sh:targetClass ex:Claim ;
+    sh:property [
+        sh:path prov:wasDerivedFrom ;
+        sh:minCount 1 ;
+        sh:message "Påståendet behöver minst en källresurs."@sv
+    ] .

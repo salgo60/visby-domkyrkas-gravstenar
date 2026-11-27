@@ -1,0 +1,43 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotationer.json",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-latin.json",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Latinsk text · Michael och Margareta: Den senare latinska inskriften nämner Michael Jönsson och Margareta Schlau. Hamner återger texten och en svensk översättning på tryckt sida 71. Rektangeln är ungefärlig.",
+        "format": "text/plain",
+        "language": "sv"
+      },
+      "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=1450,1030,880,570"
+    },
+    {
+      "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-skold.json",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Sköld · tång och bomärke: Hamner beskriver en sköld med hantverkareemblemet tång och ett litet bomärke. Markeringen är ungefärlig.",
+        "format": "text/plain",
+        "language": "sv"
+      },
+      "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=1720,1620,450,500"
+    },
+    {
+      "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-plattyska.json",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Plattyskt skriftband · granskningsförslag: De medeltida plattyska inskrifterna löper i skriftband. Denna ungefärliga markering visar ett band, men text I, text II och det omtvistade årtalet är inte exakt lokaliserade.",
+        "format": "text/plain",
+        "language": "sv"
+      },
+      "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=2480,970,230,1820"
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grav 35 – länkade belägg och proveniens</title><style>body{margin:0;background:#1d201e;color:#e8e0d2;font:16px/1.7 system-ui}main{max-width:920px;margin:auto;padding:3rem 6%}h1{font:normal clamp(2rem,5vw,3.6rem) Georgia;line-height:1.15}h2{font:normal 1.8rem Georgia}a{color:#dbc294}pre{white-space:pre-wrap;font:inherit}.box{border:1px solid #55594f;padding:1.4rem;background:#272b27;overflow-wrap:anywhere}.note{color:#bfc1b2}li{margin:.4rem 0}</style><script type="application/ld+json">{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    },
+    "hasTranscription": {
+      "@id": "ex:hasTranscription",
+      "@type": "@id"
+    },
+    "hasTranslation": {
+      "@id": "ex:hasTranslation",
+      "@type": "@id"
+    },
+    "ocrCandidate": {
+      "@id": "ex:ocrCandidate",
+      "@type": "@id"
+    },
+    "reviewedBookText": {
+      "@id": "ex:reviewedBookText",
+      "@type": "@id"
+    },
+    "ocrTextCandidate": {
+      "@id": "ex:ocrTextCandidate",
+      "@type": "@id"
+    },
+    "archiveProposal": {
+      "@id": "ex:archiveProposal",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35-forskningsmodell.html#object",
+      "@type": "schema:Dataset",
+      "schema:name": "Grav 35 – länkade belägg och proveniens",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35.html#object"
+      },
+      "schema:description": "Pilot med separata identifierare för inskrifter, avskrifter, översättningar och en preliminär bedömning.",
+      "schema:hasPart": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-i.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-i-hamner-1933.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/oversattning/hamner-35-text-i-hamner-1933.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-ii.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-ii-hamner-1933.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/oversattning/hamner-35-text-ii-hamner-1933.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-iii.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-iii-hamner-1933.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/aktivitet/hamner-35-sammanstallning-2026-10-31.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bedomning/hamner-35-vigsel-252810-utkast-2026-10-31.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/agent/ai-assisterad-sammanstallning.html#object"
+        }
+      ],
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-7.html#object"
+        },
+        {
+          "@id": "https://commons.wikimedia.org/entity/M202403018"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-35-vigsel-252810.html#object"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-i.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:inscription:hamner-35-text-i",
+      "schema:name": "Text I – Johannes från Gruten",
+      "schema:description": "latinsk medeltidsinskrift längs stenens kant. Projektets uppdelning efter Hamners Text I; kontrollera sten och bok.",
+      "schema:isPartOf": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35.html#object"
+      },
+      "schema:inLanguage": "la",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-065.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "ex:transcription": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-i-hamner-1933.html#object"
+      },
+      "ex:translation": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/oversattning/hamner-35-text-i-hamner-1933.html#object"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-i-hamner-1933.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:transcription:hamner-35-text-i-hamner-1933",
+      "schema:name": "Avskrift enligt Hamner – Text I – Johannes från Gruten",
+      "schema:text": "HIC REQVIESCIT DOMINUS JOHANNES DE GRUTEN, QVI\nOBIIT ANNO DOMINI MCCCXIIII IN DIE APOSTOLORUM\nSYMONIS ET JUDE.",
+      "schema:inLanguage": "la",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-i.html#object"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "schema:description": "Preliminär digital avskrift av Hamners normaliserade latinska återgivning, inte en bokstavstrogen avbildning av inskriften på stenen. Radbrytningar och avstavning behöver jämföras med boken."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/oversattning/hamner-35-text-i-hamner-1933.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:translation:hamner-35-text-i-hamner-1933",
+      "schema:name": "Hamners svenska översättning – Text I – Johannes från Gruten",
+      "schema:text": "Här vilar Herr Johannes från Gruten, som dog Herrens år 1314 på apostlarna Simons och Judas’ dag.",
+      "schema:inLanguage": "sv",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-i.html#object"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "schema:description": "Preliminärt digitalt utdrag ur Hamners svenska översättning; skiljetecken och ordformer behöver kontrolleras mot trycket."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-ii.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:inscription:hamner-35-text-ii",
+      "schema:name": "Text II – Botulf Mopserve",
+      "schema:description": "latinsk medeltidsinskrift längs stenens kant. Projektets uppdelning efter Hamners Text II; kontrollera sten och bok.",
+      "schema:isPartOf": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35.html#object"
+      },
+      "schema:inLanguage": "la",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-065.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "ex:transcription": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-ii-hamner-1933.html#object"
+      },
+      "ex:translation": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/oversattning/hamner-35-text-ii-hamner-1933.html#object"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-ii-hamner-1933.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:transcription:hamner-35-text-ii-hamner-1933",
+      "schema:name": "Avskrift enligt Hamner – Text II – Botulf Mopserve",
+      "schema:text": "ANNO DOMINI MCDLXIIII VI IDUS FEBRUARII OBIIT BO-\nTULPHUS MOPSERUE, CUIUS ANIMA IN PACE REQVIESCAT.",
+      "schema:inLanguage": "la",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-ii.html#object"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "schema:description": "Preliminär digital avskrift av Hamners normaliserade latinska återgivning, inte en bokstavstrogen avbildning av inskriften på stenen. Radbrytningar och avstavning behöver jämföras med boken."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/oversattning/hamner-35-text-ii-hamner-1933.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:translation:hamner-35-text-ii-hamner-1933",
+      "schema:name": "Hamners svenska översättning – Text II – Botulf Mopserve",
+      "schema:text": "Herrens år 1464 den sjette före idus i februari dog Botulf Mopserve, vars själ må vila i frid.",
+      "schema:inLanguage": "sv",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-ii.html#object"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "schema:description": "Preliminärt digitalt utdrag ur Hamners svenska översättning; skiljetecken och ordformer behöver kontrolleras mot trycket."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-iii.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:inscription:hamner-35-text-iii",
+      "schema:name": "Text III – Samuel Hansten",
+      "schema:description": "svensk inskrift i stenens mittfält. Projektets uppdelning efter Hamners Text III; kontrollera sten och bok.",
+      "schema:isPartOf": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35.html#object"
+      },
+      "schema:inLanguage": "sv",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-065.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "ex:transcription": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-iii-hamner-1933.html#object"
+      },
+      "schema:mentions": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-35-samuel-hansten.html#object"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/avskrift/hamner-35-text-iii-hamner-1933.html#object",
+      "@type": "schema:CreativeWork",
+      "schema:identifier": "visby:transcription:hamner-35-text-iii-hamner-1933",
+      "schema:name": "Avskrift enligt Hamner – Text III – Samuel Hansten",
+      "schema:text": "HÄR HWILAR SINA BEEN\nIN UNDER DENNA STEEN\nÖFVERINSPEGTOREN\nHERR SAMUEL HANSTEN\nFÖDD 1683 D 15 AVGVSTI\nDÖD 1731 D 17 DECEMB\nMED SINN TWENNE KIÄRÄLSKELIGE MAKAR\nOCH BARN\nKROPPEN HWILAR HÄR I ROO\nSIÄLEN ÄR I HIMLENS BOO\nÄREMINET LEFWER QWAR\nDYGDIGT LOFWÄRT HOOS EN HWAR",
+      "schema:inLanguage": "sv",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/inskrift/hamner-35-text-iii.html#object"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-067.html#object"
+        }
+      ],
+      "ex:reviewStatus": "ogranskad",
+      "schema:description": "Preliminär avskrift ur maskinläst boktext. Radbrytningar, skiljetecken och bokstavsformer behöver kontrolleras mot Hamner och stenen."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/aktivitet/hamner-35-sammanstallning-2026-10-31.html#object",
+      "@type": "prov:Activity",
+      "schema:identifier": "visby:activity:hamner-35-sammanstallning-2026-10-31",
+      "schema:name": "Sammanställning av ett granskningsunderlag för grav 35",
+      "schema:description": "AI-assisterad sammanställning av befintliga uppgifter den 31 oktober 2026. Detta är inte en mänsklig källgranskning och originalregistret har inte kontrollerats.",
+      "prov:startedAtTime": {
+        "@value": "2026-10-31",
+        "@type": "http://www.w3.org/2001/XMLSchema#date"
+      },
+      "prov:used": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-35-vigsel-252810.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-065.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-066.html#object"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/agent/ai-assisterad-sammanstallning.html#object"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bedomning/hamner-35-vigsel-252810-utkast-2026-10-31.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:assessment:hamner-35-vigsel-252810-utkast-2026-10-31",
+      "schema:name": "Bedömningsögonblick: Samuel Hansten och vigsel 252810",
+      "schema:about": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-35-vigsel-252810.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-35-samuel-hansten.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35.html#object"
+        }
+      ],
+      "ex:matchAssessment": "stark kandidat",
+      "ex:reviewStatus": "ogranskad",
+      "schema:description": "Återger den befintliga preliminära bedömningen: namn, yrke, ort och tid är förenliga. Personidentiteten och källhandlingen är inte granskade.",
+      "prov:wasDerivedFrom": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-35-vigsel-252810.html#object"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/aktivitet/hamner-35-sammanstallning-2026-10-31.html#object"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/agent/ai-assisterad-sammanstallning.html#object",
+      "@type": "prov:SoftwareAgent",
+      "schema:name": "AI-assisterad sammanställning",
+      "schema:description": "Programvarubaserat stöd; inget påstående om mänsklig granskning."
+    }
+  ]
+}</script></head><body><main><p><a href="/?grav=35#database">← Till grav 35</a></p><h1>Grav 35 – länkade belägg</h1><p>En gravsten, tre inskrifter och flera källor. Varje identifierare nedan kan refereras separat. Texterna är preliminära digitala utdrag och behöver jämföras med Hamners bok och stenen.</p><div class="box" id="object"><strong>Forskningsmodellens identifierare</strong><br><a href="https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35-forskningsmodell.html#object">https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-35-forskningsmodell.html#object</a><br><a href="/id/grav/hamner-35-forskningsmodell.json">Hela pilotens JSON-LD ↗</a></div><h2>Tre inskrifter</h2><ol><li><strong>Text I – Johannes från Gruten</strong>: <a href="/id/inskrift/hamner-35-text-i.html">Inskriften ↗</a> · <a href="/id/avskrift/hamner-35-text-i-hamner-1933.html">Hamners avskrift ↗</a> · <a href="/id/oversattning/hamner-35-text-i-hamner-1933.html">Svensk översättning ↗</a></li><li><strong>Text II – Botulf Mopserve</strong>: <a href="/id/inskrift/hamner-35-text-ii.html">Inskriften ↗</a> · <a href="/id/avskrift/hamner-35-text-ii-hamner-1933.html">Hamners avskrift ↗</a> · <a href="/id/oversattning/hamner-35-text-ii-hamner-1933.html">Svensk översättning ↗</a></li><li><strong>Text III – Samuel Hansten</strong>: <a href="/id/inskrift/hamner-35-text-iii.html">Inskriften ↗</a> · <a href="/id/avskrift/hamner-35-text-iii-hamner-1933.html">Hamners avskrift ↗</a> · Svenska originalet; separat översättning finns inte i underlaget</li></ol><p>Text I och II länkar till Hamners normaliserade latinska återgivningar, inte ordagranna avskrifter av stenens medeltida bokstavsformer. Text III är på svenska och har ingen separat översättning i detta pilotunderlag.</p><h2>Bok och bild</h2><p><a href="/id/bok/hamner-1933/skanning-065.html">Hamner, tryckt s. 58 ↗</a> · <a href="/id/bok/hamner-1933/skanning-066.html">s. 59 ↗</a> · <a href="/id/bok/hamner-1933/skanning-067.html">s. 60 ↗</a> · <a href="/id/bok/hamner-1933/plansch-7.html">Plansch 7 ↗</a> · <a href="https://commons.wikimedia.org/wiki/File:Plansch-07-pdfsida-283.jpg">Bilden på Wikimedia Commons ↗</a> · <a href="https://commons.wikimedia.org/entity/M202403018">Commons M202403018 ↗</a></p><p class="note">Planschen kan visa flera stenar och kopplingen ska kontrolleras. Den digitala bildfilen och bokens plansch är olika resurser.</p><h2>Personmatchning och PROV</h2><p><a href="/id/person/hamner-35-samuel-hansten.html">Samuel Hansten: lokal personpost ↗</a> · <a href="/id/arkivforslag/grav-35-vigsel-252810.html">Befintligt arkivförslag: vigsel 1719 ↗</a></p><p>Bedömningen är <strong>stark kandidat, ogranskad</strong>: namn, yrke, ort och tid stämmer i stora drag. Enstaka registerpost saknar direktlänk i det tillgängliga söksvaret. Identiteten och originalhandlingen är inte verifierade.</p><p><a href="/id/bedomning/hamner-35-vigsel-252810-utkast-2026-10-31.html">Daterad bedömningsversion ↗</a> · <a href="/id/aktivitet/hamner-35-sammanstallning-2026-10-31.html">PROV: sammanställningsaktivitet ↗</a></p><p class="note">Aktiviteten dokumenterar en AI-assisterad sammanställning; den är inte en genomförd mänsklig granskning. En framtida granskning ska sparas som en separat aktivitet och bedömningsversion.</p><h2>Återanvändning</h2><p>Projektets lokala adresser kräver långsiktig förvaltning. Wikimedia Commons och Riksarkivets egna identifierare används för deras respektive resurser; osäkra matchningar uttrycks inte som owl:sameAs.</p></main></body></html>

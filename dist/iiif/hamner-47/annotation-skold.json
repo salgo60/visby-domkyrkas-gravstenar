@@ -1,0 +1,13 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-skold.json",
+  "type": "Annotation",
+  "motivation": "commenting",
+  "body": {
+    "type": "TextualBody",
+    "value": "Sköld · tång och bomärke: Hamner beskriver en sköld med hantverkareemblemet tång och ett litet bomärke. Markeringen är ungefärlig.",
+    "format": "text/plain",
+    "language": "sv"
+  },
+  "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=1720,1620,450,500"
+}

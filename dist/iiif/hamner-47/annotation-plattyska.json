@@ -1,0 +1,13 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-plattyska.json",
+  "type": "Annotation",
+  "motivation": "commenting",
+  "body": {
+    "type": "TextualBody",
+    "value": "Plattyskt skriftband · granskningsförslag: De medeltida plattyska inskrifterna löper i skriftband. Denna ungefärliga markering visar ett band, men text I, text II och det omtvistade årtalet är inte exakt lokaliserade.",
+    "format": "text/plain",
+    "language": "sv"
+  },
+  "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=2480,970,230,1820"
+}

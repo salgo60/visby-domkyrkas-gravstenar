@@ -1,0 +1,170 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    },
+    "hasTranscription": {
+      "@id": "ex:hasTranscription",
+      "@type": "@id"
+    },
+    "hasTranslation": {
+      "@id": "ex:hasTranslation",
+      "@type": "@id"
+    },
+    "ocrCandidate": {
+      "@id": "ex:ocrCandidate",
+      "@type": "@id"
+    },
+    "reviewedBookText": {
+      "@id": "ex:reviewedBookText",
+      "@type": "@id"
+    },
+    "ocrTextCandidate": {
+      "@id": "ex:ocrTextCandidate",
+      "@type": "@id"
+    },
+    "archiveProposal": {
+      "@id": "ex:archiveProposal",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-47-vigsel-251290.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-47-vigsel-251290",
+      "schema:name": "Vigsel: Michell Jönssohn och Margreta Schlau",
+      "schema:description": "Namnen, Michells yrke handelsman, platsen och vigseldagen stämmer med Hamners uppgifter på s. 71. Namnvarianter förekommer.",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object"
+        },
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-michael-jonsson.html#object"
+        }
+      ],
+      "ex:relationToGrave": "Personer på gravstenen",
+      "ex:matchAssessment": "stark kandidat",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Namnen, Michells yrke handelsman, platsen och vigseldagen stämmer med Hamners uppgifter på s. 71. Namnvarianter förekommer.",
+      "ex:limitations": "Originalposten och eventuell gemensam förlaga är ännu inte kontrollerade. Volym och bild-ID saknas i verktygssvaret.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:registerRecordIdentifier": "Vigsel 251290",
+      "ex:registerEvidence": "Riksarkivets MCP-resultat, sökt 2026-10-31; direktlänk till registerpost och originalbild saknas i svaret.",
+      "ex:searchQuery": "Schlau; Visby; 1680–1720; vigsel",
+      "schema:temporalCoverage": "1699-11-23",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-margareta-schlau.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-47-margareta-schlau",
+      "name": {
+        "sv": "Margareta Schlau"
+      },
+      "description": {
+        "sv": "Lokal personpost baserad på det namn som Hamner återger vid grav 47. Personkopplingar till arkivträffar är förslag och måste granskas."
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/77",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=47#database"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-47-michael-jonsson.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-47-michael-jonsson",
+      "name": {
+        "sv": "Michael Jönsson"
+      },
+      "description": {
+        "sv": "Lokal personpost baserad på det namn som Hamner återger vid grav 47. Personkopplingar till arkivträffar är förslag och måste granskas."
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/77",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=47#database"
+      ]
+    }
+  ]
+}

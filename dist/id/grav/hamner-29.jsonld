@@ -1,0 +1,322 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    },
+    "ocrCandidate": {
+      "@id": "ex:ocrCandidate",
+      "@type": "@id"
+    },
+    "archiveProposal": {
+      "@id": "ex:archiveProposal",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.html#object",
+      "@type": "schema:VisualArtwork",
+      "identifier": [
+        "Hamner 29",
+        "visby:grave:hamner-29"
+      ],
+      "name": {
+        "sv": "Gravsten 29: Gravsten nr 29 (Visby domkyrka)"
+      },
+      "about": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "source": "https://www.wikidata.org/entity/Q131850998",
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=29#database",
+        "https://arkivsok.raa.se/document?uri=https%3A%2F%2Fpub.raa.se%2Fdokumentation%2F3eb36598-efdb-41e2-b140-adefd9b49b42"
+      ],
+      "description": {
+        "sv": "Stor medeltida gravhäll med sköld och en gumse med bakåtvänt huvud. Hamner nämner en möjlig tupp ovanför skölden. Ingen text enligt Hamner. Hamner (1933), tryckt s. 55. Historisk plats: korgolvets södra del. Nuvarande plats och status ej verifierade."
+      },
+      "mentionedName": {
+        "sv": [
+          "Okänd / Ospecificerad i kortutdrag"
+        ]
+      },
+      "sameAs": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#grave-29"
+      ],
+      "schema:associatedMedia": [
+        {
+          "@id": "https://pub.raa.se/dokumentation/3eb36598-efdb-41e2-b140-adefd9b49b42/visning/1"
+        }
+      ],
+      "schema:material": "Visbykalksten",
+      "candidateMatch": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.json#match-raa-16000200029645"
+      ],
+      "sourceProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.json#bok-sidhansvisning"
+      ],
+      "ocrCandidate": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.html#ocr-1933",
+      "archiveProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-29-gravbok-1680-1754.html#object"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "@type": "schema:Church",
+      "name": {
+        "de": "Dom zu Visby",
+        "en": "Visby Cathedral",
+        "sv": "Visby domkyrka",
+        "nb": "Visby domkirke",
+        "nl": "Visby Cathedral",
+        "da": "Visby Domkirke"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q664018"
+      ],
+      "seeAlso": [
+        "https://libris.kb.se/dbqsrx8x07jsb03",
+        "https://www.google.com/maps?cid=168061327904361171",
+        "https://kulturnav.org/d3aaddae-66c9-4675-a88f-26d715b9e4a7",
+        "https://samlingar.shm.se/geo/D624A488-FD04-442E-9EED-A716C8EA0304",
+        "https://www.openstreetmap.org/way/127396508"
+      ],
+      "description": {
+        "sv": "Visby domkyrka. Externa katalog- och kartsidor anges som relaterade länkar; de kan beskriva kyrkan utan att vara identiska med den fysiska byggnaden.",
+        "en": "Visby Cathedral. External catalogue and map pages are related resources; they may describe the church rather than be identical to the physical building."
+      }
+    },
+    {
+      "@id": "https://www.wikidata.org/entity/Q131850998",
+      "@type": "schema:Book",
+      "name": {
+        "sv": "Visby domkyrkas gravstenar"
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/1"
+      ]
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/3eb36598-efdb-41e2-b140-adefd9b49b42/visning/1",
+      "@type": "schema:ImageObject",
+      "schema:name": {
+        "@value": "Gravsten. Hr 29.",
+        "@language": "sv"
+      },
+      "schema:description": {
+        "@value": "Trolig matchning till Hamner 29 utifrån arkivpostens nummer och jämförelse med Hamners beskrivning, tryckt sida 55. Matchningen behöver granskas. Fotoår saknas.",
+        "@language": "sv"
+      },
+      "schema:contentUrl": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/hamner-29-raa-16000200029645.jpg"
+      },
+      "schema:creator": "J. W. Hamner",
+      "schema:license": {
+        "@id": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://arkivsok.raa.se/document?uri=https%3A%2F%2Fpub.raa.se%2Fdokumentation%2F3eb36598-efdb-41e2-b140-adefd9b49b42"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029645",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029645",
+      "description": {
+        "sv": "Gravsten. Hr 29."
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/3eb36598-efdb-41e2-b140-adefd9b49b42"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/3eb36598-efdb-41e2-b140-adefd9b49b42",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029645_540-527.TIF",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten. Hr 29."
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.json#match-raa-16000200029645",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029645",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/3eb36598-efdb-41e2-b140-adefd9b49b42"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.json#bok-sidhansvisning",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-062.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "OCR-avläst gravnummer i Hamners inventarium. Sidan kan fortsätta; kontrollera mot boken."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-062.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – Commons PDF sida 62"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 62,
+      "seeAlso": [
+        "https://commons.wikimedia.org/w/index.php?title=File:Visby_domkyrkas_gravstenar.pdf&page=62",
+        "https://digitalt.kb.se/dark-29342734/part/1/page/61"
+      ],
+      "description": {
+        "sv": "Tryckt sida 55. Commons PDF sida 62. Länken till KB är föreslagen utifrån ett sidnummerförskjutning och behöver kontrolleras."
+      },
+      "schema:pagination": "55"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.html#ocr-1933",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Hamner 29: maskinläst bokavsnitt, ogranskat",
+      "schema:text": "29.\n\n  Korgolvets S del. Stor medeltidsgravsten utan text. Mittfältet inramas\nav dubbla kantlinjer, hörncirklar med evgs. av 1400-talstyp. På mitt-\nfältet en stor snett ställd skd. i vilken en gumse med bakåtvänt huvud\när  ingraverad. Tätt över skölden ett annat djur tupp(?). Dessa in-\n —\n\nhuggningar äro osäkra i linjerna, emedan stenens yta blivit starkt av-\nflagrad.\n Vid tillhuggningen har stenen blivit sned; högra långsidan är 13 cm\nlängre än den vänstra, varigenom högra hörnet blivit på ett i ögonen fal-\nlande sätt neddraget. Denna märkliga snedhet kan knappast tillskrivas\nstenhuggarens oskicklighet; möjligen har stenen varit avsedd för en viss\nplats i kyrkogolvet, som just krävt denna snedhet hos täckhällen.\n  Visbykalksten. 246 : 233 X 157.\n Avb.: Foto ATA o. UUB.\n 56",
+      "schema:description": "Automatisk OCR och föreslagen avsnittsgräns; kontrollera mot originalet. Kan innehålla beskrivning, inskrift, översättning och kommentarer.",
+      "schema:pageStart": 55,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/61"
+      },
+      "ex:reviewStatus": "unreviewed",
+      "ex:sectionBoundaryMethod": "number"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-29-gravbok-1680-1754.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-29-gravbok-1680-1754",
+      "schema:name": "Gravbok 1680–1754 – forskningsspår för grav 29",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-29.html#object"
+      },
+      "ex:researchFocus": [],
+      "ex:researchFocusName": "Personuppgift saknas eller är inte identifierad",
+      "ex:relationToGrave": "Källförslag för grav 29",
+      "ex:matchAssessment": "källa att undersöka",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Arkivförteckningen anger en gravbok för Visby domkyrkoförsamling 1680–1754. Den kan undersökas för uppgifter om gravar, innehavare och placering.",
+      "ex:limitations": "Ingen gravspecifik träff har identifierats. Det är inte känt om denna sten eller person förekommer i volymen; kontrollera innehåll och originalhandling.",
+      "ex:archiveReference": "SE/ViLA/23085/O I b a/1",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+      },
+      "ex:archiveUrlScope": "Katalogpost för volym, inte en gravspecifik träff",
+      "ex:registerRecordIdentifier": "",
+      "ex:searchQuery": "Katalogförteckning, Visby domkyrkoförsamlings gravböcker",
+      "ex:sourceType": "Gravbok – forskningsspår",
+      "ex:sourceRetrieved": "2026-10-31",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+        },
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/61"
+        }
+      ]
+    }
+  ]
+}

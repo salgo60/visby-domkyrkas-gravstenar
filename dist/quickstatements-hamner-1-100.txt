@@ -1,0 +1,500 @@
+CREATE
+LAST	Lsv	"Gravsten nr 1 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 1"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 2 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 2"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 3 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 3"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 4 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 4"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 5 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 5"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 6 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 6"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 7 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 7"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 8 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 8"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 9 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 9"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 10 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 10"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 11 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 11"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 12 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 12"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 13 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 13"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 14 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 14"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 15 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 15"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 16 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 16"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 17 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 17"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 18 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 18"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 19 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 19"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 20 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 20"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 21 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 21"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 22 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 22"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 23 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 23"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 24 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 24"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 25 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 25"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 26 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 26"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 27 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 27"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 28 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 28"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 29 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 29"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 30 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 30"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 31 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 31"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 32 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 32"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 33 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 33"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 34 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 34"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 35 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 35"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 36 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 36"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 37 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 37"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 38 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 38"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 39 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 39"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 40 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 40"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 41 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 41"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 42 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 42"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 43 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 43"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 44 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 44"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 45 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 45"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 46 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 46"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 47 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 47"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 48 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 48"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 49 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 49"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 50 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 50"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 51 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 51"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 52 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 52"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 53 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 53"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 54 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 54"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 55 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 55"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 56 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 56"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 57 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 57"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 58 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 58"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 59 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 59"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 60 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 60"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 61 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 61"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 62 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 62"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 63 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 63"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 64 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 64"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 65 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 65"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 66 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 66"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 67 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 67"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 68 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 68"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 69 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 69"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 70 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 70"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 71 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 71"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 72 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 72"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 73 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 73"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 74 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 74"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 75 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 75"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 76 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 76"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 77 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 77"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 78 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 78"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 79 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 79"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 80 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 80"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 81 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 81"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 82 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 82"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 83 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 83"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 84 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 84"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 85 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 85"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 86 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 86"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 87 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 87"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 88 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 88"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 89 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 89"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 90 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 90"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 91 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 91"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 92 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 92"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 93 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 93"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 94 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 94"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 95 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 95"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 96 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 96"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 97 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 97"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 98 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 98"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 99 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 99"	S248	Q131850998
+CREATE
+LAST	Lsv	"Gravsten nr 100 i Visby domkyrka"
+LAST	Dsv	"gravmonument dokumenterat av J. W. Hamner"
+LAST	P31	Q203443	S248	Q131850998
+LAST	P528	"Hamner 100"	S248	Q131850998

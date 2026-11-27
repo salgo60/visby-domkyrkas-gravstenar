@@ -1,0 +1,9 @@
+PREFIX ex: <https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?claim ?grave ?value ?source WHERE {
+  ?claim a ex:Claim ;
+         ex:subject ?grave ;
+         ex:predicate ex:locationAccordingToSource ;
+         ex:value ?value ;
+         prov:wasDerivedFrom ?source .
+}

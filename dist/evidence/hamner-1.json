@@ -1,0 +1,118 @@
+{
+  "@context": {
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "schema": "https://schema.org/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "subject": {
+      "@id": "ex:subject",
+      "@type": "@id"
+    },
+    "predicate": {
+      "@id": "ex:predicate",
+      "@type": "@id"
+    },
+    "value": {
+      "@id": "ex:value",
+      "@container": "@language"
+    },
+    "validAt": "ex:validAt",
+    "pageNumber": "schema:pagination",
+    "wasDerivedFrom": {
+      "@id": "prov:wasDerivedFrom",
+      "@type": "@id"
+    },
+    "used": {
+      "@id": "prov:used",
+      "@type": "@id"
+    },
+    "target": {
+      "@id": "ex:target",
+      "@type": "@id"
+    },
+    "status": {
+      "@id": "ex:status",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "isPartOf": {
+      "@id": "schema:isPartOf",
+      "@type": "@id"
+    },
+    "url": {
+      "@id": "schema:url",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/evidence/hamner-1.json#hamner-s31",
+      "@type": [
+        "prov:Entity",
+        "schema:CreativeWork"
+      ],
+      "name": {
+        "sv": "Hamner, Visby domkyrkas gravstenar (1933), tryckt sida 31"
+      },
+      "pageNumber": "31",
+      "isPartOf": "https://www.wikidata.org/entity/Q131850998",
+      "url": "https://digitalt.kb.se/dark-29342734/part/1/page/1",
+      "description": {
+        "sv": "Bokens början hos KB; länken är inte en direktlänk till tryckt sida 31."
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/evidence/hamner-1.json#claim-location-1933",
+      "@type": [
+        "prov:Entity",
+        "ex:Claim"
+      ],
+      "subject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-1.html#object",
+      "predicate": "ex:locationAccordingToSource",
+      "value": {
+        "sv": "Högkoret, norr om altaret"
+      },
+      "validAt": "1933",
+      "wasDerivedFrom": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/evidence/hamner-1.json#hamner-s31",
+      "status": "ex:sourceChecked",
+      "description": {
+        "sv": "Hamner beskriver placeringen i boken 1933 och uppger att stenen flyttades 1892. Uppgiften säger inte i sig var stenen finns i dag."
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/evidence/hamner-1.json#assessment-location",
+      "@type": [
+        "prov:Activity",
+        "ex:Assessment"
+      ],
+      "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/evidence/hamner-1.json#claim-location-1933",
+      "used": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/evidence/hamner-1.json#hamner-s31"
+      ],
+      "status": "ex:needsCurrentLocationCheck",
+      "description": {
+        "sv": "Den historiska uppgiften är skild från frågan om dagens placering. För aktuell plats behövs ett senare daterat belägg."
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/evidence/hamner-1.json#question-current-location",
+      "@type": "ex:ResearchQuestion",
+      "about": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-1.html#object",
+      "status": "ex:unanswered",
+      "description": {
+        "sv": "Ligger stenen fortfarande norr om altaret? Kontrollera på plats och dokumentera datum, fotografi och källa."
+      }
+    }
+  ]
+}

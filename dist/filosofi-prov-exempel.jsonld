@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "schema": "https://schema.org/",
+    "ex": "https://example.org/loe#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/loe-demo/grav-47",
+      "@type": "prov:Entity",
+      "schema:name": "Hamner 47",
+      "schema:url": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-47.html"
+      }
+    },
+    {
+      "@id": "https://example.org/loe-demo/elsebe",
+      "@type": "prov:Entity",
+      "schema:name": "Elsebe Graden",
+      "schema:description": "Illustrativ personnod, inte en verifierad extern identitet."
+    },
+    {
+      "@id": "https://example.org/loe-demo/hamner-s70",
+      "@type": "prov:Entity",
+      "schema:name": "Hamner 1933, tryckt sida 70",
+      "schema:url": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+      }
+    },
+    {
+      "@id": "https://example.org/loe-demo/lm-referat",
+      "@type": "prov:Entity",
+      "schema:name": "Hamners referat av äldre läsning i Lm 386",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/loe-demo/hamner-s70"
+      },
+      "schema:description": "Inte en egen kontroll av Lm 386; uppgiften återges via Hamner."
+    },
+    {
+      "@id": "https://example.org/loe-demo/pastaende-1449",
+      "@type": "prov:Entity",
+      "schema:name": "Hamners läsning: Elsebe Graden dog 1449",
+      "ex:subject": {
+        "@id": "https://example.org/loe-demo/elsebe"
+      },
+      "ex:predicate": {
+        "@id": "http://www.wikidata.org/prop/direct/P570"
+      },
+      "ex:value": {
+        "@value": "1449",
+        "@type": "xsd:gYear"
+      },
+      "ex:assessment": "Hamners läsning; kontrollera mot boken och stenen",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/loe-demo/hamner-s70"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/loe-demo/aktivitet"
+      }
+    },
+    {
+      "@id": "https://example.org/loe-demo/pastaende-1459",
+      "@type": "prov:Entity",
+      "schema:name": "Äldre läsning enligt Hamners referat: 1459",
+      "ex:subject": {
+        "@id": "https://example.org/loe-demo/elsebe"
+      },
+      "ex:predicate": {
+        "@id": "http://www.wikidata.org/prop/direct/P570"
+      },
+      "ex:value": {
+        "@value": "1459",
+        "@type": "xsd:gYear"
+      },
+      "ex:assessment": "Hamner beskriver detta som en felläsning",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/loe-demo/lm-referat"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/loe-demo/aktivitet"
+      }
+    },
+    {
+      "@id": "https://example.org/loe-demo/aktivitet",
+      "@type": "prov:Activity",
+      "schema:name": "Illustrativ AI-stödd extraktion",
+      "prov:used": {
+        "@id": "https://example.org/loe-demo/hamner-s70"
+      },
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/loe-demo/ai-agent"
+      },
+      "schema:description": "Påhittad exempelaktivitet, inte en logg över en verklig körning."
+    },
+    {
+      "@id": "https://example.org/loe-demo/ai-agent",
+      "@type": "prov:SoftwareAgent",
+      "schema:name": "Illustrativ AI-assistent"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "schema": "https://schema.org/",
+    "ex": "https://example.org/loe#"
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-latin.json",
+      "@type": "prov:Entity",
+      "schema:name": "Latinsk text · Michael och Margareta",
+      "schema:description": "Den senare latinska inskriften nämner Michael Jönsson och Margareta Schlau. Hamner återger texten och en svensk översättning på tryckt sida 71. Rektangeln är ungefärlig.",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://commons.wikimedia.org/wiki/File:Plansch-20-pdfsida-297.jpg"
+        },
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/77"
+        }
+      ],
+      "ex:reviewStatus": "preliminär",
+      "ex:spatialPrecision": "ungefärlig"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-skold.json",
+      "@type": "prov:Entity",
+      "schema:name": "Sköld · tång och bomärke",
+      "schema:description": "Hamner beskriver en sköld med hantverkareemblemet tång och ett litet bomärke. Markeringen är ungefärlig.",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://commons.wikimedia.org/wiki/File:Plansch-20-pdfsida-297.jpg"
+        },
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+        }
+      ],
+      "ex:reviewStatus": "preliminär",
+      "ex:spatialPrecision": "ungefärlig"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-plattyska.json",
+      "@type": "prov:Entity",
+      "schema:name": "Plattyskt skriftband · granskningsförslag",
+      "schema:description": "De medeltida plattyska inskrifterna löper i skriftband. Denna ungefärliga markering visar ett band, men text I, text II och det omtvistade årtalet är inte exakt lokaliserade.",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://commons.wikimedia.org/wiki/File:Plansch-20-pdfsida-297.jpg"
+        },
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/76"
+        }
+      ],
+      "ex:reviewStatus": "preliminär",
+      "ex:spatialPrecision": "ungefärlig"
+    }
+  ]
+}

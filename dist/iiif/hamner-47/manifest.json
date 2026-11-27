@@ -1,0 +1,118 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "sv": [
+      "Grav 47 – plansch 20, med preliminära markeringar"
+    ]
+  },
+  "summary": {
+    "sv": [
+      "Prototyp: markeringarna är ungefärliga och ska kontrolleras mot boken och stenen."
+    ]
+  },
+  "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "sv": [
+        "Källa"
+      ]
+    },
+    "value": {
+      "sv": [
+        "J. W. Hamner, plansch 20 ur Visby domkyrkas gravstenar. Wikimedia Commons; CC0 enligt filbeskrivningen."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://commons.wikimedia.org/wiki/File:Plansch-20-pdfsida-297.jpg",
+      "type": "Text",
+      "label": {
+        "sv": [
+          "Bildens filbeskrivning på Wikimedia Commons"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json",
+      "type": "Canvas",
+      "label": {
+        "sv": [
+          "Grav 47 på plansch 20"
+        ]
+      },
+      "width": 2986,
+      "height": 4037,
+      "items": [
+        {
+          "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/painting-page.json",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/painting.json",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Plansch-20-pdfsida-297.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2986,
+                "height": 4037
+              },
+              "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json"
+            }
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotationer.json",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-latin.json",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "value": "Latinsk text · Michael och Margareta: Den senare latinska inskriften nämner Michael Jönsson och Margareta Schlau. Hamner återger texten och en svensk översättning på tryckt sida 71. Rektangeln är ungefärlig.",
+                "format": "text/plain",
+                "language": "sv"
+              },
+              "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=1450,1030,880,570"
+            },
+            {
+              "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-skold.json",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "value": "Sköld · tång och bomärke: Hamner beskriver en sköld med hantverkareemblemet tång och ett litet bomärke. Markeringen är ungefärlig.",
+                "format": "text/plain",
+                "language": "sv"
+              },
+              "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=1720,1620,450,500"
+            },
+            {
+              "id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/annotation-plattyska.json",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": {
+                "type": "TextualBody",
+                "value": "Plattyskt skriftband · granskningsförslag: De medeltida plattyska inskrifterna löper i skriftband. Denna ungefärliga markering visar ett band, men text I, text II och det omtvistade årtalet är inte exakt lokaliserade.",
+                "format": "text/plain",
+                "language": "sv"
+              },
+              "target": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/iiif/hamner-47/canvas.json#xywh=2480,970,230,1820"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

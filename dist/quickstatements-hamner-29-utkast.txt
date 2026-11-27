@@ -1,0 +1,5 @@
+CREATE
+LAST|Lsv|"Gravsten 29 i Visby domkyrka"
+LAST|Dsv|"medeltida gravhäll beskriven av J. W. Hamner"
+LAST|P31|Q203443
+LAST|P1343|Q131850998|P304|"55"

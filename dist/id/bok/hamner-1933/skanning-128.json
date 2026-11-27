@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-128.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – Commons PDF sida 128"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 128,
+      "seeAlso": [
+        "https://commons.wikimedia.org/w/index.php?title=File:Visby_domkyrkas_gravstenar.pdf&page=128",
+        "https://digitalt.kb.se/dark-29342734/part/1/page/127"
+      ],
+      "description": {
+        "sv": "Tryckt sida 121. Commons PDF sida 128. Länken till KB är föreslagen utifrån ett sidnummerförskjutning och behöver kontrolleras."
+      },
+      "schema:pagination": "121"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-131.json#bok-sidhansvisning",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-131.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-128.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "OCR-avläst gravnummer i Hamners inventarium. Sidan kan fortsätta; kontrollera mot boken."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-132.json#bok-sidhansvisning",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-132.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-128.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "OCR-avläst gravnummer i Hamners inventarium. Sidan kan fortsätta; kontrollera mot boken."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      }
+    }
+  ]
+}

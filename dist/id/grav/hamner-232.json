@@ -1,0 +1,318 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.html#object",
+      "@type": "schema:VisualArtwork",
+      "identifier": [
+        "Hamner 232",
+        "visby:grave:hamner-232"
+      ],
+      "name": {
+        "sv": "Gravsten 232: Gravsten nr 232 (Visby domkyrka)"
+      },
+      "about": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "source": "https://www.wikidata.org/entity/Q131850998",
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=232#database"
+      ],
+      "description": {
+        "sv": "Projektets sammanställning: kontrollera identifiering, uppgifter och plats mot Hamners bok och originalkällor. Om gravstenen har flyttats innebär kopplingen till domkyrkan inte att den finns där idag."
+      },
+      "mentionedName": {
+        "sv": [
+          "Okänd / Ospecificerad i kortutdrag"
+        ]
+      },
+      "sameAs": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#grave-232"
+      ],
+      "candidateMatch": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#match-raa-16000200029809",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#match-raa-16000200029810"
+      ],
+      "sourceProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#bok-sidhansvisning",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#bok-plansch-22"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "@type": "schema:Church",
+      "name": {
+        "de": "Dom zu Visby",
+        "en": "Visby Cathedral",
+        "sv": "Visby domkyrka",
+        "nb": "Visby domkirke",
+        "nl": "Visby Cathedral",
+        "da": "Visby Domkirke"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q664018"
+      ],
+      "seeAlso": [
+        "https://libris.kb.se/dbqsrx8x07jsb03",
+        "https://www.google.com/maps?cid=168061327904361171",
+        "https://kulturnav.org/d3aaddae-66c9-4675-a88f-26d715b9e4a7",
+        "https://samlingar.shm.se/geo/D624A488-FD04-442E-9EED-A716C8EA0304",
+        "https://www.openstreetmap.org/way/127396508"
+      ],
+      "description": {
+        "sv": "Visby domkyrka. Externa katalog- och kartsidor anges som relaterade länkar; de kan beskriva kyrkan utan att vara identiska med den fysiska byggnaden.",
+        "en": "Visby Cathedral. External catalogue and map pages are related resources; they may describe the church rather than be identical to the physical building."
+      }
+    },
+    {
+      "@id": "https://www.wikidata.org/entity/Q131850998",
+      "@type": "schema:Book",
+      "name": {
+        "sv": "Visby domkyrkas gravstenar"
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/1"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029809",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029809",
+      "description": {
+        "sv": "Gravsten. Hr 232."
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/0e5f4ddf-ebab-447a-a7c7-48adb0289c15"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/0e5f4ddf-ebab-447a-a7c7-48adb0289c15",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029809_540-645.TIF",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten. Hr 232."
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#match-raa-16000200029809",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029809",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/0e5f4ddf-ebab-447a-a7c7-48adb0289c15"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029810",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029810",
+      "description": {
+        "sv": "Gravsten. Hr 232. Foto av teckning av P.A. Säve. Arkivet beskriver fotografiet som en reproduktion av en teckning."
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/f088eb57-141e-4bb6-abc9-608bf1baa5ce"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "http://rightsstatements.org/vocab/CNE/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/f088eb57-141e-4bb6-abc9-608bf1baa5ce",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029810_",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten. Hr 232. Foto av teckning av P.A. Säve."
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#match-raa-16000200029810",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029810",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/f088eb57-141e-4bb6-abc9-608bf1baa5ce"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#bok-sidhansvisning",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-185.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "OCR-avläst gravnummer i Hamners inventarium. Sidan kan fortsätta; kontrollera mot boken."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.json#bok-plansch-22",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-232.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-22.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Förslag baserat på Wikimedia Commons bildbeskrivning och projektets planschregister. Kontrollera att numret syns i planschen."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://commons.wikimedia.org/wiki/File:Plansch-22-pdfsida-299.jpg"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-185.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – Commons PDF sida 185"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 185,
+      "seeAlso": [
+        "https://commons.wikimedia.org/w/index.php?title=File:Visby_domkyrkas_gravstenar.pdf&page=185",
+        "https://digitalt.kb.se/dark-29342734/part/1/page/184"
+      ],
+      "description": {
+        "sv": "Tryckt sida 178. Commons PDF sida 185. Länken till KB är föreslagen utifrån ett sidnummerförskjutning och behöver kontrolleras."
+      },
+      "schema:pagination": "178"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-22.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – plansch 22"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 22,
+      "seeAlso": [
+        "https://commons.wikimedia.org/wiki/File:Plansch-22-pdfsida-299.jpg"
+      ],
+      "description": {
+        "sv": "Plansch i Hamners bok; Commons-bildens motivkoppling behöver kontrolleras."
+      }
+    }
+  ]
+}

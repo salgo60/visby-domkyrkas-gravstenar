@@ -1,0 +1,490 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "name": {
+      "@id": "schema:name",
+      "@container": "@language"
+    },
+    "description": {
+      "@id": "schema:description",
+      "@container": "@language"
+    },
+    "identifier": "schema:identifier",
+    "sameAs": {
+      "@id": "owl:sameAs",
+      "@type": "@id"
+    },
+    "seeAlso": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "schema:about",
+      "@type": "@id"
+    },
+    "mentions": {
+      "@id": "schema:mentions",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "schema:subjectOf",
+      "@type": "@id"
+    },
+    "descriptionUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "mentionedName": {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#mentionedName",
+      "@container": "@language"
+    },
+    "ex": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "candidateMatch": {
+      "@id": "ex:candidateMatch",
+      "@type": "@id"
+    },
+    "candidateImage": {
+      "@id": "ex:candidateImage",
+      "@type": "@id"
+    },
+    "matchSubject": {
+      "@id": "ex:matchSubject",
+      "@type": "@id"
+    },
+    "matchStatus": {
+      "@id": "ex:matchStatus",
+      "@type": "@id"
+    },
+    "matchMethod": {
+      "@id": "ex:matchMethod",
+      "@container": "@language"
+    },
+    "sourceProposal": {
+      "@id": "ex:sourceProposal",
+      "@type": "@id"
+    },
+    "sourceDocument": {
+      "@id": "ex:sourceDocument",
+      "@type": "@id"
+    },
+    "ocrCandidate": {
+      "@id": "ex:ocrCandidate",
+      "@type": "@id"
+    },
+    "archiveProposal": {
+      "@id": "ex:archiveProposal",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object",
+      "@type": "schema:VisualArtwork",
+      "identifier": [
+        "Hamner 10",
+        "visby:grave:hamner-10"
+      ],
+      "name": {
+        "sv": "Gravsten 10: Gravsten nr 10 (Anders Wiman)"
+      },
+      "about": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "source": "https://www.wikidata.org/entity/Q131850998",
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=10#database"
+      ],
+      "description": {
+        "sv": "Projektets sammanställning: kontrollera identifiering, uppgifter och plats mot Hamners bok och originalkällor. Om gravstenen har flyttats innebär kopplingen till domkyrkan inte att den finns där idag."
+      },
+      "mentionedName": {
+        "sv": [
+          "Anders Wiman",
+          "M.C. Rosenwall",
+          "Hel. Molander / Jens Höeg"
+        ]
+      },
+      "sameAs": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#grave-10"
+      ],
+      "candidateMatch": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.json#match-raa-16000200029602"
+      ],
+      "sourceProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.json#bok-sidhansvisning",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.json#bok-plansch-40"
+      ],
+      "ocrCandidate": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#ocr-1933",
+      "archiveProposal": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-10-gravbok-1680-1754.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-10-dod-410950.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-10-vigsel-266691.html#object"
+      ],
+      "mentions": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-anders-wiman.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-m-c-rosenwall.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-hel-molander.html#object",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-jens-hoeg.html#object"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/#cathedral",
+      "@type": "schema:Church",
+      "name": {
+        "de": "Dom zu Visby",
+        "en": "Visby Cathedral",
+        "sv": "Visby domkyrka",
+        "nb": "Visby domkirke",
+        "nl": "Visby Cathedral",
+        "da": "Visby Domkirke"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q664018"
+      ],
+      "seeAlso": [
+        "https://libris.kb.se/dbqsrx8x07jsb03",
+        "https://www.google.com/maps?cid=168061327904361171",
+        "https://kulturnav.org/d3aaddae-66c9-4675-a88f-26d715b9e4a7",
+        "https://samlingar.shm.se/geo/D624A488-FD04-442E-9EED-A716C8EA0304",
+        "https://www.openstreetmap.org/way/127396508"
+      ],
+      "description": {
+        "sv": "Visby domkyrka. Externa katalog- och kartsidor anges som relaterade länkar; de kan beskriva kyrkan utan att vara identiska med den fysiska byggnaden.",
+        "en": "Visby Cathedral. External catalogue and map pages are related resources; they may describe the church rather than be identical to the physical building."
+      }
+    },
+    {
+      "@id": "https://www.wikidata.org/entity/Q131850998",
+      "@type": "schema:Book",
+      "name": {
+        "sv": "Visby domkyrkas gravstenar"
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/1"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029602",
+      "@type": "schema:Photograph",
+      "identifier": "Kulturmiljöbild 16000200029602",
+      "description": {
+        "sv": "Gravsten, Hr 10"
+      },
+      "schema:subjectOf": {
+        "@id": "https://pub.raa.se/dokumentation/aca693f9-1d4c-4d46-a7ac-c0969434b8cd"
+      },
+      "schema:creator": {
+        "@type": "schema:Person",
+        "name": {
+          "sv": "J. W. Hamner"
+        }
+      },
+      "schema:license": {
+        "@id": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "schema:additionalType": {
+        "@id": "https://www.wikidata.org/entity/Q125191"
+      }
+    },
+    {
+      "@id": "https://pub.raa.se/dokumentation/aca693f9-1d4c-4d46-a7ac-c0969434b8cd",
+      "@type": "schema:CreativeWork",
+      "identifier": "KMB_16000200029602_540-498.TIF",
+      "name": {
+        "sv": "RAÄ:s arkivpost: Gravsten, Hr 10"
+      },
+      "schema:publisher": {
+        "@type": "schema:Organization",
+        "name": {
+          "sv": "Riksantikvarieämbetet"
+        }
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.json#match-raa-16000200029602",
+      "@type": "ex:ImageMatchProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object",
+      "candidateImage": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/raa-hamner-kandidater.json#photo-16000200029602",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Arkivbeskrivningens Hr-nummer har jämförts maskinellt med Hamner-numret. Matchningen behöver granskas mot boken och bilden."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://pub.raa.se/dokumentation/aca693f9-1d4c-4d46-a7ac-c0969434b8cd"
+      },
+      "schema:dateCreated": {
+        "@value": "2026-10-30",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.json#bok-sidhansvisning",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-042.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "OCR-avläst gravnummer i Hamners inventarium. Sidan kan fortsätta; kontrollera mot boken."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.json#bok-plansch-40",
+      "@type": "ex:SourceLocatorProposal",
+      "matchSubject": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object",
+      "sourceDocument": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-40.html#object",
+      "matchStatus": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/vocab#Unreviewed",
+      "matchMethod": {
+        "sv": "Förslag baserat på Wikimedia Commons bildbeskrivning och projektets planschregister. Kontrollera att numret syns i planschen."
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://commons.wikimedia.org/wiki/File:Plansch-40-pdfsida-317.jpg"
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/skanning-042.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – Commons PDF sida 42"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 42,
+      "seeAlso": [
+        "https://commons.wikimedia.org/w/index.php?title=File:Visby_domkyrkas_gravstenar.pdf&page=42",
+        "https://digitalt.kb.se/dark-29342734/part/1/page/41"
+      ],
+      "description": {
+        "sv": "Tryckt sida 35. Commons PDF sida 42. Länken till KB är föreslagen utifrån ett sidnummerförskjutning och behöver kontrolleras."
+      },
+      "schema:pagination": "35"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/bok/hamner-1933/plansch-40.html#object",
+      "@type": "schema:CreativeWork",
+      "name": {
+        "sv": "Hamners bok – plansch 40"
+      },
+      "schema:isPartOf": {
+        "@id": "https://www.wikidata.org/entity/Q131850998"
+      },
+      "schema:position": 40,
+      "seeAlso": [
+        "https://commons.wikimedia.org/wiki/File:Plansch-40-pdfsida-317.jpg"
+      ],
+      "description": {
+        "sv": "Plansch i Hamners bok; Commons-bildens motivkoppling behöver kontrolleras."
+      }
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#ocr-1933",
+      "@type": "schema:CreativeWork",
+      "schema:name": "Hamner 10: maskinläst bokavsnitt, ogranskat",
+      "schema:text": "10. Pl. 40.\n\n Högkorets N del. Rikt skulpterad 1600-talssten, försedd med ny in-\nskrift vid början av 1800-talet, då den ursprungliga danska inskriften\n(Ti) med upphöjda bokstäver bortslipades och ersattes av en annan grav-\nskrift (Tu) utförd med vacker nedsänkt skrivstil. Förändringen berörde\nendast själva texten; stenens hela utsmyckning i barockstil behölls oför-\nändrad. Nedtill är uthugget en kyrka och några höga torn inom en kre-\nnelerad mur stiliserad bild av Visborg (?); därnedom vilar en kerub\n —\n\nmed högra armen stödd på en dödskalle, under det att den andra håller\nett timglas. I hörnen förekomma vapensköldar. Stenen i gott skick.\n ölandskalksten. 241x119.\n Litt. o.  avb.: SpW s. 242; AGW 912 (avskrift efter Spegel); PAS 1853\nn:r 4; Abg fig.; Foto ATA o. UUB.\n\n  Ursprunglig text enligt Abg:s fig.:\n Text I: HERVNDER HVILER\n ERLIG OC WELBIVRDIG\n HÉNRICH HÖEG SOM\n DÖDE HER PAA WISBORG\n SLOT DEN 9 IVNY.\n ANNO 1628 DER HANS\n KIERE FADER ERLIG OG\n WELBIVRDIG MAND IENS\n\n  1\n = sedan den från Adam stammande arvsynden utplånats genom dopet, d. v. s. sedan\njag 2 undfått dopet.\n =\n Jag dog samma dag jag föddes.\n 36\n\n HÖEG TIL WANG HAFDE\n FORNEFNDE SLODT WDI\n FORLENING ♦ GVD GIFVE\n HANEM MED ALLE TROE\n CHRISTNE EN GL^DE\n LIG OC ^REFVLD>OP=\n STANDELSE AMEN#\n\n  Anm. Iens Höeg til Wang var länsherre på Gotland i sex år, 1627—•\n33-\n\n Text II: KonyL Räntemädtaren\n Anderd Talman\n Född 1729\n Död 1801\n Gift 1. med Al: C: Rodenwall\n Död 1793\n 2. med Hel: Alolander\n Död 1812\n Commemoratio Afortid,\n Optima Philodophia.\n Att hava döden i minnet\n är den bästa levnadsvisheten.",
+      "schema:description": "Automatisk OCR och föreslagen avsnittsgräns; kontrollera mot originalet. Kan innehålla beskrivning, inskrift, översättning och kommentarer.",
+      "schema:pageStart": 35,
+      "prov:wasDerivedFrom": {
+        "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/41"
+      },
+      "ex:reviewStatus": "unreviewed",
+      "ex:sectionBoundaryMethod": "number"
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-10-gravbok-1680-1754.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-10-gravbok-1680-1754",
+      "schema:name": "Gravbok 1680–1754 – forskningsspår för grav 10",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object"
+      },
+      "ex:researchFocus": [],
+      "ex:researchFocusName": "Anders Wiman; M.C. Rosenwall; Hel. Molander / Jens Höeg",
+      "ex:relationToGrave": "Källförslag för grav 10",
+      "ex:matchAssessment": "källa att undersöka",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Arkivförteckningen anger en gravbok för Visby domkyrkoförsamling 1680–1754. Den kan undersökas för uppgifter om gravar, innehavare och placering.",
+      "ex:limitations": "Ingen gravspecifik träff har identifierats. Det är inte känt om denna sten eller person förekommer i volymen; kontrollera innehåll och originalhandling.",
+      "ex:archiveReference": "SE/ViLA/23085/O I b a/1",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+      },
+      "ex:archiveUrlScope": "Katalogpost för volym, inte en gravspecifik träff",
+      "ex:registerRecordIdentifier": "",
+      "ex:searchQuery": "Katalogförteckning, Visby domkyrkoförsamlings gravböcker",
+      "ex:sourceType": "Gravbok – forskningsspår",
+      "ex:sourceRetrieved": "2026-10-31",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://sok.riksarkivet.se/arkiv/KxaOnrHUlaU6If4xzHdxp4"
+        },
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/41"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-10-dod-410950.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-10-dod-410950",
+      "schema:name": "Dödregister: Anders Wiman",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-anders-wiman.html#object"
+        }
+      ],
+      "ex:researchFocusName": "Anders Wiman",
+      "ex:relationToGrave": "Källförslag för grav 10",
+      "ex:matchAssessment": "möjlig kandidat",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Namn och dödsår stämmer med webbplatsens uppgifter; kontrollera inskriften och den äldre texten på samma sten.",
+      "ex:limitations": " Registerträffen är inte granskad mot originalet; verktygssvaret saknar volym och bild-ID.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:archiveUrlScope": "Kyrkoarkiv på arkivnivå, inte direkt till registerposten",
+      "ex:registerRecordIdentifier": "Döda 410950",
+      "ex:searchQuery": "Visby domkyrkoförsamling; namnvariant; dödregister",
+      "ex:sourceType": "Dödregister",
+      "ex:sourceRetrieved": "2026-10-31",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/41"
+        }
+      ],
+      "schema:temporalCoverage": "1801-12-23",
+      "ex:registerEvidence": "Indexträff via Riksarkivets MCP; direktlänk till posten och bild-ID saknades i svaret."
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-anders-wiman.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-10-anders-wiman",
+      "name": {
+        "sv": "Anders Wiman"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för ett namn på eller kopplat till Hamners gravpost. Identitet mot registerträffen är ett ogranskat förslag."
+      },
+      "seeAlso": [
+        "https://digitalt.kb.se/dark-29342734/part/1/page/41",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=10#database"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/arkivforslag/grav-10-vigsel-266691.html#object",
+      "@type": "prov:Entity",
+      "schema:identifier": "visby:archive-proposal:grav-10-vigsel-266691",
+      "schema:name": "Vigsel: Anders Wiman och Helena Molander",
+      "schema:about": {
+        "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object"
+      },
+      "ex:researchFocus": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-anders-wiman.html#object"
+        }
+      ],
+      "ex:researchFocusName": "Anders Wiman",
+      "ex:relationToGrave": "Källförslag för grav 10",
+      "ex:matchAssessment": "stark kandidat",
+      "ex:reviewStatus": "ogranskad",
+      "ex:matchExplanation": "Vigselregistret anger Anders Wiman, kunglig räntmästare, och Helena Molander i Visby 1794. Hamners gravtext anger räntmästaren Anders Wiman och hans andra maka Helena Molander; OCR-läsningen bör kontrolleras mot boksidan.",
+      "ex:limitations": "Samma namn och ämbete talar för kopplingen, men originalhandlingen och Hamners tryckta text har inte granskats. Registersvaret anger arkivbildare men saknar volym och bild-ID; länken gäller kyrkoarkivet, inte den enskilda posten.",
+      "ex:archiveReference": "SE/ViLA/23085",
+      "ex:archiveUrl": {
+        "@id": "https://sok.riksarkivet.se/arkiv/YcCtIrDNdKohFTX3C3OYk0"
+      },
+      "ex:archiveUrlScope": "Kyrkoarkiv på arkivnivå, inte direkt till registerposten",
+      "ex:registerRecordIdentifier": "Vigsel 266691",
+      "ex:registerEvidence": "Indexuppgift från Riksarkivet MCP; enskild registerpost saknar direktlänk i svaret.",
+      "ex:searchQuery": "Visby stadsförsamling; namnvariant; vigselregister",
+      "ex:sourceType": "Vigselregister",
+      "ex:sourceRetrieved": "2026-10-31",
+      "schema:temporalCoverage": "1794-06-26",
+      "schema:provider": {
+        "@id": "https://riksarkivet.se/"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://digitalt.kb.se/dark-29342734/part/1/page/41"
+        }
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-m-c-rosenwall.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-10-m-c-rosenwall",
+      "name": {
+        "sv": "M.C. Rosenwall"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för en person som anges i projektets uppgifter om Hamner 10. Namnformen, identiteten och kopplingen till gravstenen behöver kontrolleras mot Hamners bok och originalkällor.",
+        "en": "Local research record for a person named in the project record for Hamner 10. The name, identity and connection require verification against Hamner and original sources."
+      },
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object"
+        }
+      ],
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=10#database",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-hel-molander.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-10-hel-molander",
+      "name": {
+        "sv": "Hel. Molander"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för en person som anges i projektets uppgifter om Hamner 10. Namnformen, identiteten och kopplingen till gravstenen behöver kontrolleras mot Hamners bok och originalkällor.",
+        "en": "Local research record for a person named in the project record for Hamner 10. The name, identity and connection require verification against Hamner and original sources."
+      },
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object"
+        }
+      ],
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=10#database",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html"
+      ]
+    },
+    {
+      "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/person/hamner-10-jens-hoeg.html#object",
+      "@type": "schema:Person",
+      "identifier": "visby:person:hamner-10-jens-hoeg",
+      "name": {
+        "sv": "Jens Höeg"
+      },
+      "description": {
+        "sv": "Lokal forskningspost för en person som anges i projektets uppgifter om Hamner 10. Namnformen, identiteten och kopplingen till gravstenen behöver kontrolleras mot Hamners bok och originalkällor.",
+        "en": "Local research record for a person named in the project record for Hamner 10. The name, identity and connection require verification against Hamner and original sources."
+      },
+      "schema:subjectOf": [
+        {
+          "@id": "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html#object"
+        }
+      ],
+      "seeAlso": [
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/?grav=10#database",
+        "https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/id/grav/hamner-10.html"
+      ]
+    }
+  ]
+}
