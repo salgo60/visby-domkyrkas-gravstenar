@@ -2,6 +2,11 @@
 
 Källkod och portabel utgåva av den levande utställningen om J. W. Hamners inventarium. Exporten utgår från den publicerade Sites-versionen 75, Git-commit `904efa3af542c2854ff7285194c84c5046688073`. Den svenska och engelska webbversionen finns i samma gränssnitt, med `?lang=sv` respektive `?lang=en`.
 
+[https://github.com/salgo60/visby-domkyrkas-gravstenar](https://visby-domkyrkas-gravstenar.salgo60.chatgpt.site/)
+
+<img width="1678" height="937" alt="image" src="https://github.com/user-attachments/assets/f91dd06d-91d2-4285-8c19-0f066897847b" />
+
+
 ## Starta lokalt
 
 Använd Python 3.13.1, den verifierade versionen. Bygget använder bara standardbiblioteket. Git behövs för versionshistoriken. Ingen installation från npm eller PyPI behövs.
